@@ -1,0 +1,9 @@
+ {
+  "name": "T-Shirt",
+  "price": 499,
+  "category": "Apparel",
+  "variants": [
+    { "color": "Red", "size": "M", "stock": 20 },
+    { "color": "Blue", "size": "L", "stock": 15 }
+  ]
+}
